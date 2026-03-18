@@ -3,7 +3,7 @@ import { ImageWithFallback } from '@/app/components/Sigma/ImageWithFallback';
 
 export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
   return (
-    <main className="flex-1 overflow-hidden bg-gradient-to-br from-gray-50 to-white">
+    <main className="flex-1 overflow-hidden bg-gradient-to-br from-gray-50 to-white dark:from-gray-900 dark:to-gray-800">
       <div className="max-w-[1400px] mx-auto px-6 h-full flex items-center justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 w-full items-center py-12">
 
@@ -27,7 +27,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
                 <div className="absolute inset-0 rounded-full border-2 border-blue-500/20 scale-125"></div>
 
                 {/* Main photo container */}
-                <div className="relative w-64 h-64 rounded-full overflow-hidden border-8 border-white shadow-2xl">
+                <div className="relative w-64 h-64 rounded-full overflow-hidden border-8 border-white dark:border-gray-700 shadow-2xl">
                   <div className="absolute inset-0 bg-gradient-to-br from-[#FF6B6B]/10 to-transparent"></div>
                   <ImageWithFallback
                     src="/images/profile/tarun.jpeg"
@@ -37,7 +37,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
                 </div>
 
                 {/* Status indicator */}
-                <div className="absolute bottom-4 right-4 bg-white rounded-full p-2 shadow-lg border-4 border-white">
+                <div className="absolute bottom-4 right-4 bg-white dark:bg-gray-800 rounded-full p-2 shadow-lg border-4 border-white dark:border-gray-700">
                   <div className="w-6 h-6 bg-green-500 rounded-full"></div>
                 </div>
               </div>
@@ -46,25 +46,25 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
             {/* Intro Text */}
             <div className="flex-1 text-center lg:text-left max-w-xl">
               <div className="mb-4">
-                <p className="text-lg text-gray-600">
+                <p className="text-lg text-gray-600 dark:text-gray-400">
                   Greetings, I'm
                 </p>
               </div>
 
-              <h1 className="text-5xl lg:text-6xl font-bold mb-3 bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
+              <h1 className="text-5xl lg:text-6xl font-bold mb-3 bg-gradient-to-r from-gray-900 to-gray-700 dark:from-white dark:to-gray-300 bg-clip-text text-transparent">
                 Tarun Rajput
               </h1>
 
-              <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-                <span className="text-[#187cc4] font-semibold">An aspiring Cloud Engineer.</span>
+              <p className="text-xl text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                <span className="text-[#187cc4] dark:text-blue-400 font-semibold">An aspiring Cloud Engineer.</span>
               </p>
 
-              <p className="text-base text-gray-600 mb-4 leading-relaxed">
+              <p className="text-base text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
                 I work with cloud technologies to build scalable, secure, and reliable systems.
                 My focus is on cloud infrastructure, deployment, and modern cloud platforms.
               </p>
 
-              <p className="text-base text-gray-600 mb-8 leading-relaxed">
+              <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
                 I enjoy learning new tools and building solutions that solve real-world problems.
               </p>
 

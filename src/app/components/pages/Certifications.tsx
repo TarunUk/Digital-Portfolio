@@ -95,26 +95,23 @@ export function Certifications() {
     const [selectedCertificate, setSelectedCertificate] = useState<Certificate | null>(null);
 
     return (
-        <main className="flex-1 overflow-auto">
+        <main className="flex-1 overflow-auto bg-white dark:bg-gray-900">
             <div className="max-w-[1000px] mx-auto px-6 py-6">
-                {/* Header */}
                 <div className="mb-6">
-                    <h1 className="text-3xl mb-2">Certifications</h1>
-                    <p className="text-gray-600 text-sm">
+                    <h1 className="text-3xl mb-2 text-gray-900 dark:text-white">Certifications</h1>
+                    <p className="text-gray-600 dark:text-gray-400 text-sm">
                         Professional certificates and courses completed
                     </p>
                 </div>
 
-                {/* Certificates Grid with Image Previews */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                     {certificates.map((cert) => (
                         <div
                             key={cert.id}
                             onClick={() => setSelectedCertificate(cert)}
-                            className="group cursor-pointer border border-gray-200 rounded-xl overflow-hidden hover:border-purple-500 hover:shadow-lg transition-all duration-300"
+                            className="group cursor-pointer border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:border-purple-500 dark:hover:border-purple-400 hover:shadow-lg transition-all duration-300 bg-white dark:bg-gray-800"
                         >
-                            {/* Certificate Image Preview */}
-                            <div className="relative h-40 bg-gradient-to-br from-gray-100 to-gray-50 overflow-hidden">
+                            <div className="relative h-40 bg-gradient-to-br from-gray-100 to-gray-50 dark:from-gray-700 dark:to-gray-800 overflow-hidden">
                                 <img
                                     src={cert.image}
                                     alt={cert.title}
@@ -123,33 +120,31 @@ export function Certifications() {
                                         e.currentTarget.src = 'https://via.placeholder.com/400x200?text=Certificate';
                                     }}
                                 />
-                                {/* Overlay on hover */}
                                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
-                                    <span className="bg-white text-purple-600 px-3 py-1 rounded-full text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <span className="bg-white dark:bg-gray-800 text-purple-600 dark:text-purple-400 px-3 py-1 rounded-full text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                                         View Certificate
                                     </span>
                                 </div>
                             </div>
 
-                            {/* Certificate Info */}
                             <div className="p-4">
-                                <h3 className="text-base font-bold mb-1 line-clamp-2 group-hover:text-purple-600 transition-colors">
+                                <h3 className="text-base font-bold mb-1 line-clamp-2 text-gray-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
                                     {cert.title}
                                 </h3>
-                                <p className="text-xs text-gray-600 mb-2">
+                                <p className="text-xs text-gray-600 dark:text-gray-400 mb-2">
                                     {cert.issuer}
                                 </p>
                                 <div className="flex items-center justify-between">
-                                    <span className="text-xs text-gray-500 font-mono">
+                                    <span className="text-xs text-gray-500 dark:text-gray-500 font-mono">
                                         {cert.date}
                                     </span>
                                     {cert.verifyLink && (
-                                        <a
+                                            <a
                                             href={cert.verifyLink}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             onClick={(e) => e.stopPropagation()}
-                                            className="text-purple-600 hover:text-purple-700 transition-colors"
+                                            className="text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 transition-colors"
                                             title="Verify Certificate"
                                         >
                                             <ExternalLink className="w-4 h-4" />
@@ -162,17 +157,15 @@ export function Certifications() {
                 </div>
             </div>
 
-            {/* Certificate Modal - Compact Design */}
             {selectedCertificate && (
                 <div
                     className="fixed inset-0 backdrop-blur-[4px] flex items-center justify-center p-4 z-50"
                     onClick={() => setSelectedCertificate(null)}
                 >
                     <div
-                        className="bg-white rounded-2xl max-w-2xl w-full relative shadow-2xl border border-gray-200"
+                        className="bg-white dark:bg-gray-800 rounded-2xl max-w-2xl w-full relative shadow-2xl border border-gray-200 dark:border-gray-700"
                         onClick={(e) => e.stopPropagation()}
                     >
-                        {/* Mac-style Close Button */}
                         <button
                             onClick={() => setSelectedCertificate(null)}
                             className="absolute top-4 left-4 w-3 h-3 bg-red-500 rounded-full hover:bg-red-600 transition-all z-10 shadow-md flex items-center justify-center"
@@ -180,24 +173,21 @@ export function Certifications() {
                             <X className="w-2 h-2 text-white" strokeWidth={3} />
                         </button>
 
-                        {/* Certificate content */}
                         <div className="p-6">
                             <div className="mb-4 pl-6">
-                                <h2 className="text-xl font-bold mb-1">{selectedCertificate.title}</h2>
-                                <p className="text-sm text-gray-600">{selectedCertificate.issuer} • {selectedCertificate.date}</p>
+                                <h2 className="text-xl font-bold mb-1 text-gray-900 dark:text-white">{selectedCertificate.title}</h2>
+                                <p className="text-sm text-gray-600 dark:text-gray-400">{selectedCertificate.issuer} • {selectedCertificate.date}</p>
                             </div>
 
-                            {/* Certificate Image */}
                             <img
                                 src={selectedCertificate.image}
                                 alt={selectedCertificate.title}
-                                className="w-full h-auto rounded-xl border border-gray-200"
+                                className="w-full h-auto rounded-xl border border-gray-200 dark:border-gray-700"
                                 onError={(e) => {
                                     e.currentTarget.src = 'https://via.placeholder.com/800x600?text=Certificate+Image';
                                 }}
                             />
 
-                            {/* Verify Link */}
                             {selectedCertificate.verifyLink && (
                                 <div className="mt-4 flex justify-center">
                                     <a

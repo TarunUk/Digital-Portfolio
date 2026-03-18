@@ -14,6 +14,7 @@ type Page = 'home' | 'skills' | 'projects' | 'certifications' | 'achievements' |
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
   const [showTerminal, setShowTerminal] = useState(false);
+  const [darkMode, setDarkMode] = useState(false); // 👈 ADD THIS
 
   const renderPage = () => {
     switch (currentPage) {
@@ -35,9 +36,16 @@ export default function App() {
   };
 
   return (
-    <div className="h-screen bg-white flex flex-col overflow-hidden">
+    // 👇 CHANGE THIS LINE ONLY - add `dark` class and dark bg
+    <div className={`h-screen flex flex-col overflow-hidden ${darkMode ? 'dark bg-gray-900' : 'bg-white'}`}>
       {/* Header with Navigation */}
-      <Header currentPage={currentPage} onNavigate={(page) => setCurrentPage(page as Page)} />
+      {/* 👇 ADD darkMode and setDarkMode props */}
+      <Header
+        currentPage={currentPage}
+        onNavigate={(page) => setCurrentPage(page as Page)}
+        darkMode={darkMode}
+        setDarkMode={setDarkMode}
+      />
 
       {/* Main Content - Pages */}
       {renderPage()}

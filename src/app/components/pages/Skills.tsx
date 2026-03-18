@@ -1,36 +1,30 @@
 import { Code, Cloud, Wrench, Users } from 'lucide-react';
 
-// Using same tag colors as Projects page
 const tagColors: Record<string, string> = {
-    Python: "bg-blue-100 text-blue-700",
-    Cpp: "bg-blue-100 text-blue-700",
-    SQL: "bg-blue-100 text-blue-700",
-    Java: "bg-blue-100 text-blue-700",
-    JavaScript: "bg-blue-100 text-blue-700",
-    "C#": "bg-blue-100 text-blue-700",
-
-    "HTML/CSS": "bg-indigo-100 text-indigo-700",
-    Linux: "bg-indigo-100 text-indigo-700",
-
-    AWS: "bg-amber-100 text-amber-700",
-    Azure: "bg-sky-100 text-sky-700",
-    Docker: "bg-teal-100 text-teal-700",
-    Kubernetes: "bg-violet-100 text-violet-700",
-
-    Git: "bg-emerald-100 text-emerald-700",
-    GitHub: "bg-teal-100 text-teal-700",
-    Figma: "bg-fuchsia-100 text-fuchsia-700",
-    Render: "bg-teal-100 text-teal-700",
-
-    Teamwork: "bg-rose-100 text-rose-700",
-    Adaptability: "bg-orange-100 text-orange-700",
-    "Active Listening": "bg-purple-100 text-purple-700",
-    "Self Learning": "bg-green-100 text-green-700",
+    Python: "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    Cpp: "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    SQL: "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    Java: "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    JavaScript: "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    "C#": "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+    "HTML/CSS": "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300",
+    Linux: "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300",
+    AWS: "bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300",
+    Azure: "bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300",
+    Docker: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
+    Kubernetes: "bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300",
+    Git: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300",
+    GitHub: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
+    Figma: "bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/30 dark:text-fuchsia-300",
+    Render: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
+    Teamwork: "bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-300",
+    Adaptability: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
+    "Active Listening": "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300",
+    "Self Learning": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
 };
 
-const getTagColor = (tag: string) => tagColors[tag] || "bg-gray-100 text-gray-700";
+const getTagColor = (tag: string) => tagColors[tag] || "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300";
 
-// Skill logos mapping
 const skillLogos: Record<string, string> = {
     Python: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
     Cpp: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
@@ -38,12 +32,10 @@ const skillLogos: Record<string, string> = {
     Java: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
     "HTML/CSS": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
     "C#": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
-
     AWS: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
     Azure: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
     Docker: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
     Kubernetes: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
-
     Git: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
     GitHub: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
     Figma: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
@@ -86,32 +78,28 @@ const skillCategories: SkillCategory[] = [
 
 export function Skills() {
     return (
-        <main className="flex-1 overflow-auto">
+        <main className="flex-1 overflow-auto bg-white dark:bg-gray-900">
             <div className="max-w-[1100px] mx-auto px-7 py-10">
-                {/* Header - Matching Projects style */}
                 <div className="mb-10">
-                    <h1 className="text-4xl mb-3">Skills</h1>
-                    <p className="text-gray-600 text-base">
+                    <h1 className="text-4xl mb-3 text-gray-900 dark:text-white">Skills</h1>
+                    <p className="text-gray-600 dark:text-gray-400 text-base">
                         Technical skills and tools I work with across various domains
                     </p>
                 </div>
 
-                {/* Skills Grid - Matching Projects card design */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     {skillCategories.map((category, index) => (
                         <div
                             key={index}
-                            className="border border-gray-200 rounded-xl p-6 hover:border-black transition-all duration-300 bg-gradient-to-br from-white to-gray-50/30"
+                            className="border border-gray-200 dark:border-gray-700 rounded-xl p-6 hover:border-black dark:hover:border-white transition-all duration-300 bg-gradient-to-br from-white to-gray-50/30 dark:from-gray-800 dark:to-gray-900"
                         >
-                            {/* Category Header */}
                             <div className="flex items-center gap-3 mb-5">
                                 <div className={`w-12 h-12 ${category.iconBg} rounded-xl flex items-center justify-center text-white shadow-md`}>
                                     {category.icon}
                                 </div>
-                                <h2 className="text-xl font-semibold">{category.title}</h2>
+                                <h2 className="text-xl font-semibold text-gray-900 dark:text-white">{category.title}</h2>
                             </div>
 
-                            {/* Skills with Logos - Matching Projects tag style */}
                             <div className="flex flex-wrap gap-2">
                                 {category.skills.map((skill, i) => (
                                     <div
