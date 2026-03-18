@@ -18,12 +18,12 @@ const tagColors: Record<string, string> = {
     Pandas: "bg-orange-100 text-orange-700",
     "Power BI": "bg-red-100 text-red-700",
 
-    FastAPI: "bg-violet-100 text-violet-700",
-    Django: "bg-purple-100 text-purple-700",
-    PostgreSQL: "bg-sky-100 text-sky-700",
-    SQLAlchemy: "bg-violet-100 text-violet-700",
-    Alembic: "bg-purple-100 text-purple-700",
-    Pydantic: "bg-violet-100 text-violet-700",
+    AWS: "bg-violet-100 text-violet-700",
+    Kubernetes: "bg-purple-100 text-purple-700",
+    Azure: "bg-sky-100 text-sky-700",
+    Linux: "bg-violet-100 text-violet-700",
+    CSS: "bg-purple-100 text-purple-700",
+    HTML: "bg-violet-100 text-violet-700",
 
     GitHub: "bg-teal-100 text-teal-700",
     Docker: "bg-teal-100 text-teal-700",

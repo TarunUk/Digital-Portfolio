@@ -54,7 +54,7 @@ export function FooterApis({ onOpenTerminal }: FooterApisProps) {
 
             {/* Analytics Button */}
             <a
-              href="https://cloud.umami.is/analytics/eu/share/w3OTIP9hQIi0PNfT"
+              href="https://cloud.umami.is/analytics/us/websites/f8308f68-d4f7-4845-ae17-371fe049b331"
               target="_blank"
               rel="noopener noreferrer"
               className="relative group w-6 h-6 rounded-full border border-gray-300 hover:border-black hover:bg-black hover:text-white transition-all duration-300 flex items-center justify-center"
