@@ -36,7 +36,7 @@ export function Resume() {
     const [activeTab, setActiveTab] = useState<Tab>('education');
 
     const handleDownloadResume = () => {
-        window.open('/assets/resume.pdf', '_blank');
+        window.open('/assets/TarunCV.pdf', '_blank');
     };
 
     const tabs = [
@@ -101,8 +101,8 @@ export function Resume() {
                                         LPU, Punjab • 2023 - 2027
                                     </p>
                                     <p className="text-gray-700 text-sm">
-                                        Specializing in Data Science and Machine Learning. Strong foundation in algorithms,
-                                        data structures, and building scalable ML solutions.
+                                        Specializing in Cloud Computing.
+                                        Strong foundation in cloud infrastructure, deployment, and building scalable cloud solutions.
                                     </p>
                                 </div>
                             </div>
@@ -111,10 +111,10 @@ export function Resume() {
                             <div className="relative border-l-4 border-gray-300 pl-6 pb-4">
                                 <div className="absolute left-[-10px] top-0 w-4 h-4 bg-gray-300 rounded-full border-4 border-white"></div>
                                 <div className="bg-gradient-to-br from-blue-50 to-white border-2 border-blue-200 rounded-xl p-4 hover:border-blue-500 transition-all duration-300">
-                                    <h3 className="text-xl font-bold mb-1">(+2) NEB</h3>
+                                    <h3 className="text-xl font-bold mb-1">(+2) CBSE</h3>
                                     <p className="text-blue-600 mb-2 font-mono text-xs flex items-center gap-1.5">
                                         <Calendar className="w-3 h-3" />
-                                        Sagarmatha School, Pokhara • 2021 - 2023
+                                        Vivekanand Vidyapeeth School, Uttar Pradesh • 2021 - 2023
                                     </p>
                                     <p className="text-gray-700 text-sm">
                                         Science stream with Mathematics and Computer Science.
@@ -129,7 +129,7 @@ export function Resume() {
                                     <h3 className="text-xl font-bold mb-1">Secondary Education Examination (SEE)</h3>
                                     <p className="text-blue-600 mb-2 font-mono text-xs flex items-center gap-1.5">
                                         <Calendar className="w-3 h-3" />
-                                        Tarakunj Secondary School, Pokhara • 2021
+                                        British Olivia School, Punjab • 2021
                                     </p>
                                     <p className="text-gray-700 text-sm">
                                         Completed secondary level education.
@@ -149,11 +149,10 @@ export function Resume() {
                                     <h3 className="text-xl font-bold mb-1">Summer Training</h3>
                                     <p className="text-blue-600 mb-2 font-mono text-xs flex items-center gap-1.5">
                                         <Calendar className="w-3 h-3" />
-                                        W3grads (Angaar Batch) • Jun/July-2024
+                                        Board Infinity • Jun/July-2024
                                     </p>
                                     <p className="text-gray-700 text-sm">
-                                        Developed backend features using Django MVT, implementing authentication,
-                                        CRUD operations, and REST APIs with Django REST Framework
+                                        Completed foundational training in Python, covering programming basics and core concepts.
                                     </p>
                                 </div>
                             </div>
@@ -175,9 +174,9 @@ export function Resume() {
                             </div>
 
                             <div className="bg-gradient-to-br from-blue-50 to-white border-2 border-blue-200 rounded-xl p-4 hover:border-blue-500 transition-all duration-300">
-                                <h3 className="text-base mb-3 font-bold text-gray-900">Data Science</h3>
+                                <h3 className="text-base mb-3 font-bold text-gray-900">Cloud Computing</h3>
                                 <div className="flex flex-wrap gap-2">
-                                    {['Pandas', 'NumPy', 'Matplotlib', 'Excel', 'Power BI', 'Scikit-learn'].map(skill => (
+                                    {['AWS', 'Azure', 'Docker', 'Kubernetes', 'Cloud Networking'].map(skill => (
                                         <span key={skill} className={`px-3 py-1.5 text-sm font-medium rounded ${getTagColor(skill)}`}>
                                             {skill}
                                         </span>
@@ -186,9 +185,9 @@ export function Resume() {
                             </div>
 
                             <div className="bg-gradient-to-br from-blue-50 to-white border-2 border-blue-200 rounded-xl p-4 hover:border-blue-500 transition-all duration-300">
-                                <h3 className="text-base mb-3 font-bold text-gray-900">Backend</h3>
+                                <h3 className="text-base mb-3 font-bold text-gray-900">Frame Work</h3>
                                 <div className="flex flex-wrap gap-2">
-                                    {['FastAPI', 'Django', 'PostgreSQL', 'Pydantic', 'Alembic', 'SQLAlchemy'].map(skill => (
+                                    {['HTML', 'CSS', 'ASP.NET'].map(skill => (
                                         <span key={skill} className={`px-3 py-1.5 text-sm font-medium rounded ${getTagColor(skill)}`}>
                                             {skill}
                                         </span>
@@ -199,7 +198,7 @@ export function Resume() {
                             <div className="bg-gradient-to-br from-blue-50 to-white border-2 border-blue-200 rounded-xl p-4 hover:border-blue-500 transition-all duration-300">
                                 <h3 className="text-base mb-3 font-bold text-gray-900">Tools & Platforms</h3>
                                 <div className="flex flex-wrap gap-2">
-                                    {['Docker', 'Git', 'GitHub'].map(skill => (
+                                    {['Docker', 'Git', 'GitHub', 'Linux'].map(skill => (
                                         <span key={skill} className={`px-3 py-1.5 text-sm font-medium rounded ${getTagColor(skill)}`}>
                                             {skill}
                                         </span>
@@ -214,22 +213,22 @@ export function Resume() {
                         <div className="space-y-3">
                             {[
                                 {
-                                    title: 'Cloud Computing',
+                                    title: 'Internet of Things',
                                     issuer: 'NPTEL',
                                     date: 'Oct 2025',
-                                    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToPVpb3tJn_WuYQ9auOiHrOKPpshJmsZ2SvA&s'
+                                    logo: 'https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL25CS147S95870078410928835'
                                 },
                                 {
-                                    title: 'FastAPI - The Complete Course 2026',
-                                    issuer: 'Udemy',
-                                    date: 'Nov 2025',
-                                    logo: 'https://www.udemy.com/staticx/udemy/images/v7/logo-udemy.svg'
+                                    title: 'Java - The Complete Course 2026',
+                                    issuer: 'DevTown',
+                                    date: 'Jan 2026',
+                                    logo: 'https://media.licdn.com/dms/image/v2/C4E0BAQEBQ0ItUQd9GA/company-logo_200_200/company-logo_200_200/0/1662036891199/devtown_in_logo?e=2147483647&v=beta&t=Hf-n88vMkzoJomBFugU4iUTFhH9ZNGu0Z1pZdv7dWPY'
                                 },
                                 {
-                                    title: 'Full Stack with AI Agents',
-                                    issuer: 'W3grads',
-                                    date: 'Jul 2025',
-                                    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVyxrV0jwhX8Ip0zzZ7JiEgvRMsP_FdPGvaw&s'
+                                    title: 'Fundamentals of Network Communication',
+                                    issuer: 'Coursera',
+                                    date: 'Sep 2024',
+                                    logo: 'https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg'
                                 },
                                 {
                                     title: 'Packet Switching Networks and Algorithms',
@@ -238,10 +237,10 @@ export function Resume() {
                                     logo: 'https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg'
                                 },
                                 {
-                                    title: 'Peer-to-Peer Protocols and LANs',
-                                    issuer: 'Coursera',
-                                    date: 'Oct 2024',
-                                    logo: 'https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg'
+                                    title: 'Complete Python Bootcamp',
+                                    issuer: 'Udemy',
+                                    date: 'Feb 2024',
+                                    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmNYdgtGqG4D9mGjqKiglVzSkGNjSQKhwArQ&s'
                                 },
 
                             ].map((cert, i) => (

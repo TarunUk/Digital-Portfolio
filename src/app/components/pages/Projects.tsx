@@ -68,72 +68,65 @@ type Project = {
 /* Data  */
 const projects: Project[] = [
   {
-    title: 'Ames Housing Price Prediction',
-    description: 'Housing price prediction model focused on comprehensive data preprocessing including handling missing values, feature encoding, scaling, and feature engineering techniques.',
-    detailedDescription: 'A comprehensive machine learning project that predicts housing prices using the Ames Housing dataset. This project demonstrates end-to-end data science workflow from data cleaning to model deployment.',
+    title: 'Serverless Personal Cloud Storage System',
+
+    description: 'Cloud-based file storage application built using AWS serverless services, enabling secure file uploads and scalable cloud storage management.',
+
+    detailedDescription: 'A cloud computing project demonstrating serverless architecture using AWS services. The application allows users to upload and manage files through a web interface while backend processing is handled by AWS Lambda and API Gateway, with files stored securely in Amazon S3. The project also integrates CI/CD automation and Docker containerization to showcase DevOps practices alongside cloud deployment.',
+
     features: [
-      'Comprehensive data preprocessing and cleaning',
-      'Advanced feature engineering techniques',
-      'Multiple regression models comparison',
-      'Cross-validation and hyperparameter tuning',
-      'Detailed exploratory data analysis'
+      'Serverless backend architecture using AWS Lambda',
+      'REST API integration with Amazon API Gateway',
+      'Secure file storage and management with Amazon S3',
+      'Frontend deployment using AWS Amplify',
+      'CI/CD pipeline automation using GitHub Actions',
+      'Docker containerization for consistent development environments'
+
     ],
-    tags: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib'],
-    demo: "https://www.kaggle.com/code/prashantbrl/ames-house-predcition-final",
-    dataset: "https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques",
-    image: "/assets/projects/Ames.jpg"
+    tags: ['AWS', 'Python', 'Serverless', 'API Gateway', 'Amazon S3', 'AWS Lambda', 'Docker', 'GitHub Actions'],
+
+//     demo: "https://your-amplify-app-link.amplifyapp.com",
+       github: 'https://github.com/TarunUk/Personal-Cloud-Storage',
+//     dataset: "N/A",
+
+    image: "/assets/projects/cloud-storage.jpeg"
   },
   {
-    title: 'EV Charging Infrastructure Analysis',
-    description: 'Interactive Power BI dashboard analyzing electric vehicle charging station distribution, usage patterns, and infrastructure gaps across regions.',
-    detailedDescription: 'An interactive Power BI dashboard that provides insights into electric vehicle charging infrastructure, analyzing distribution patterns, usage trends, and identifying areas for infrastructure development.',
+    title: 'Automated Resume Generator',
+    description: 'Command-line based application that generates professional HTML resumes by integrating Java for input handling and Python for automated resume creation.',
+    detailedDescription: 'An automated resume generator that combines Java and Python to streamline resume creation. Users input their details through the command line, which are processed and used by a Python script to generate a clean, structured HTML resume that opens automatically in the browser. The system eliminates manual formatting and simplifies resume building.',
     features: [
-      'Interactive visualizations for geographic distribution',
-      'Usage pattern analysis across different time periods',
-      'Infrastructure gap identification',
-      'Regional comparison metrics',
-      'Real-time data filtering and drill-down capabilities'
+      'Automated resume generation workflow',
+      'Java and Python integration for processing',
+      'Command-line based user input system',
+      'Dynamic HTML resume creation',
+      'Automatic opening of generated resume in browser',
+      'Structured and clean resume layout'
     ],
-    tags: ['Power BI', 'Data Analysis', 'Data Visualization'],
-    github: 'https://github.com/Prashant-Baral/Electric-Vehicle-Charging-Stations-Analysis',
-    demo: 'https://app.powerbi.com/view?r=eyJrIjoiZTljNjcwYjctMGExYi00ODdhLWFiM2YtODhmMWE0OTVmNzljIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D',
-    dataset: "https://afdc.energy.gov/data",
-    image: "/assets/projects/EV_first.png"
+    tags: ['Java', 'Python', 'HTML', 'Automation'],
+    github: 'https://github.com/TarunUk/Resume-Builder',
+   // demo: 'https://app.powerbi.com/view?r=eyJrIjoiZTljNjcwYjctMGExYi00ODdhLWFiM2YtODhmMWE0OTVmNzljIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D',
+   // dataset: "https://afdc.energy.gov/data",
+    image: "/assets/projects/resume-builder.jpeg"
   },
   {
-    title: 'Todo API with FastAPI',
-    description: 'Full-featured RESTful API with JWT authentication, PostgreSQL database, user management, and admin controls. Deployed on Render with automated testing and migrations.',
-    detailedDescription: 'A production-ready RESTful API built with FastAPI featuring secure authentication, database management, and comprehensive CRUD operations. Includes user roles, admin controls, and automated deployment.',
-    features: [
-      'JWT-based authentication and authorization',
-      'User role management (Admin/Regular users)',
-      'Complete CRUD operations for todos',
-      'PostgreSQL database with SQLAlchemy ORM',
-      'Automated database migrations with Alembic',
-      'Deployed on Render with CI/CD pipeline'
-    ],
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Alembic', 'Pydantic'],
-    github: 'https://github.com/Prashant-Baral/TodoApp_FastAPI',
-    demo: 'https://todoapp-fastapi-2zwu.onrender.com/',
+   title: 'Voter List Management System',
+   description: 'Web-based application for managing voter information with role-based access, allowing users to submit requests and admins to review and manage voter data.',
+   detailedDescription: 'A secure voter list management system built using ASP.NET MVC that enables users to view their voter details and submit change requests, while administrators can manage voter records and approve or reject requests through a dedicated dashboard. The system ensures efficient data handling with role-based access and validation.',
+   features: [
+     'User registration and authentication system',
+     'Admin dashboard for managing voter records',
+     'View and manage voter details',
+     'Submit and track voter change requests',
+     'Admin approval and rejection of requests',
+     'Role-based access control (Admin/User)',
+     'Secure validation and data handling'
+   ],
+   tags: ['ASP.NET MVC', 'C#', 'SQL Server', 'HTML', 'CSS', 'Bootstrap'],
+   github: 'https://github.com/TarunUk/Voter-List',
+   // demo: 'https://todoapp-fastapi-2zwu.onrender.com/',
     image: "/assets/projects/todo_app.png"
   },
-  {
-    title: 'Electric Vehicle Market Analysis',
-    description: 'Comprehensive Excel dashboard examining EV adoption trends, market share, vehicle specifications, and growth patterns in the automotive industry.',
-    detailedDescription: 'A detailed Excel-based analysis dashboard that tracks electric vehicle market trends, adoption rates, and provides insights into the growing EV automotive sector.',
-    features: [
-      'Interactive pivot tables for multi-dimensional analysis',
-      'Dynamic charts showing adoption trends',
-      'Market share analysis by manufacturer',
-      'Vehicle specification comparisons',
-      'Growth pattern visualizations',
-      'Year-over-year trend analysis'
-    ],
-    tags: ['Excel', 'Data Analysis', 'Pivot Tables', 'Data Visualization'],
-    github: 'https://github.com/Prashant-Baral/Electric-Vehicle-insights-Dashboard',
-    dataset: "https://catalog.data.gov/dataset/electric-vehicle-population-data",
-    image: "/assets/projects/dashboard.png"
-  }
 ];
 
 export function Projects() {
@@ -186,7 +179,7 @@ export function Projects() {
         <div className="mb-10">
           <h1 className="text-4xl mb-3">Projects</h1>
           <p className="text-gray-600 text-base">
-            A selection of data science and ML projects built end-to-end.
+            A collection of cloud, automation, and web development projects built to solve real-world problems.
           </p>
         </div>
 

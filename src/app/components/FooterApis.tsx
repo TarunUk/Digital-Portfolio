@@ -19,7 +19,7 @@ export function FooterApis({ onOpenTerminal }: FooterApisProps) {
         <div className="flex items-center justify-between text-xs text-gray-500">
           {/* Left: Copyright */}
           <div>
-            © {new Date().getFullYear()} Prashant Baral
+            © {new Date().getFullYear()} Tarun Rajput
           </div>
 
           {/* Center: Status */}

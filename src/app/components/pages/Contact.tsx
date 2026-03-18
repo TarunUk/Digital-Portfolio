@@ -27,23 +27,23 @@ export function Contact() {
   };
 
   const handleEmailClick = () => {
-    window.location.href = "mailto:baralprashant09@gmail.com";
+    window.location.href = "mailto:tarunrajput.8606@gmail.com";
   };
 
   const handlePhoneClick = () => {
-    window.location.href = "tel:+919876543210";
+    window.location.href = "tel:+917986932332";
   };
 
   const handleGithubClick = () => {
-    window.open("https://github.com/prashant-baral", "_blank", "noopener,noreferrer");
+    window.open("https://github.com/TarunUk", "_blank", "noopener,noreferrer");
   };
 
   const handleLinkedinClick = () => {
-    window.open("https://www.linkedin.com/in/prashantbaral1/", "_blank", "noopener,noreferrer");
+    window.open("https://www.linkedin.com/in/tarunrajput123/", "_blank", "noopener,noreferrer");
   };
 
-  const handleTwitterClick = () => {
-    window.open("https://twitter.com", "_blank", "noopener,noreferrer");
+  const handleEmailSocialClick = () => {
+    window.open("mailto:tarunrajput.8606@gmail.com");
   };
 
   return (
@@ -131,7 +131,7 @@ export function Contact() {
                 onClick={handleEmailClick}
                 className=" hover:underline text-xs text-left"
               >
-                baralprashant09@gmail.com
+                tarunrajput.8606@gmail.com
               </button>
             </div>
 
@@ -147,7 +147,7 @@ export function Contact() {
                 onClick={handlePhoneClick}
                 className=" hover:underline text-xs text-left"
               >
-                +91 98765 43210
+                +91 79869 32332
               </button>
             </div>
 
@@ -159,7 +159,7 @@ export function Contact() {
                 </div>
                 <h3 className="text-sm font-semibold">Location</h3>
               </div>
-              <p className="text-gray-600 text-xs">Pokhara,Gandaki</p>
+              <p className="text-gray-600 text-xs">Kannauj, UttarPradesh</p>
             </div>
 
             {/* Social Links */}
@@ -178,11 +178,12 @@ export function Contact() {
                 >
                   <Linkedin className="w-3.5 h-3.5" />
                 </button>
+
                 <button
-                  onClick={handleTwitterClick}
-                  className="w-8 h-8 bg-sky-500 text-white rounded-full hover:bg-sky-600 transition-all duration-300 flex items-center justify-center"
+                  onClick={handleEmailSocialClick}
+                  className="w-8 h-8 bg-red-500 text-white rounded-full hover:bg-red-600 transition-all duration-300 flex items-center justify-center"
                 >
-                  <Twitter className="w-3.5 h-3.5" />
+                  <Mail className="w-3.5 h-3.5" />
                 </button>
               </div>
             </div>

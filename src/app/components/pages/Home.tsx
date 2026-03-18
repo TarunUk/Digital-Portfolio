@@ -30,8 +30,8 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
                 <div className="relative w-64 h-64 rounded-full overflow-hidden border-8 border-white shadow-2xl">
                   <div className="absolute inset-0 bg-gradient-to-br from-[#FF6B6B]/10 to-transparent"></div>
                   <ImageWithFallback
-                    src="/images/profile/prashant.jpg"
-                    alt="Prashant Baral"
+                    src="/images/profile/tarun.jpeg"
+                    alt="Tarun Rajput"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -52,19 +52,20 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
               </div>
 
               <h1 className="text-5xl lg:text-6xl font-bold mb-3 bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
-                Prashant Baral
+                Tarun Rajput
               </h1>
 
               <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-                A passionate <span className="text-[#187cc4] font-semibold">Data Science and ML learner</span>
+                <span className="text-[#187cc4] font-semibold">An aspiring Cloud Engineer.</span>
               </p>
 
               <p className="text-base text-gray-600 mb-4 leading-relaxed">
-                I work with data to turn messy, real-world problems into clear, usable insights. My focus is on data analysis, machine learning, and building reliable systems.
+                I work with cloud technologies to build scalable, secure, and reliable systems.
+                My focus is on cloud infrastructure, deployment, and modern cloud platforms.
               </p>
 
               <p className="text-base text-gray-600 mb-8 leading-relaxed">
-                I love bringing ideas to life through creativity, constantly learning new technologies to solve challenging problems.
+                I enjoy learning new tools and building solutions that solve real-world problems.
               </p>
 
               <div className="flex gap-4 mx-auto lg:mx-0 justify-center lg:justify-start flex-wrap">
