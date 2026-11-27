@@ -35,6 +35,12 @@ const tagColors: Record<string, string> = {
   "Node.js": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
   "Docker Hub": "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
   "CI/CD": "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300",
+  "Docker Compose": "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+  "GitHub Actions": "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300",
+  "AWS EC2": "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
+  "Nginx": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
+  "Express.js": "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300",
+  "MySQL": "bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300",
 };
 
 const getTagColor = (tag: string) =>
@@ -118,6 +124,34 @@ const projects: Project[] = [
     tags: ['Jenkins', 'Docker', 'Docker Hub', 'Node.js', 'GitHub', 'CI/CD', 'HTML/CSS'],
     github: 'https://github.com/TarunUk/Jenkins-Project',
     image: "/assets/projects/jenkins-pipeline.png"
+  },
+  {
+    title: 'Docker Multi-Tier Application',
+    description: 'Containerized multi-tier web application using Docker Compose, featuring an Nginx frontend, Node.js backend, and MySQL database with AWS EC2 deployment.',
+    detailedDescription: 'A DevOps project demonstrating the containerization and deployment of a multi-tier web application. The application consists of a frontend built with HTML, CSS, and JavaScript served through Nginx, a Node.js and Express backend API, and a MySQL database. Docker Compose manages the services, networking, and port mapping, while GitHub Actions automates the CI workflow. The application is deployed on AWS EC2 and can be accessed through a public browser endpoint.',
+    features: [
+      'Frontend containerization using Nginx',
+      'Node.js and Express backend API',
+      'MySQL database running in a Docker container',
+      'Multi-container orchestration using Docker Compose',
+      'Container networking and port mapping',
+      'GitHub Actions CI workflow automation',
+      'Deployment on AWS EC2',
+      'Public browser access to the application'
+    ],
+    tags: [
+      'Docker',
+      'Docker Compose',
+      'Node.js',
+      'Express.js',
+      'MySQL',
+      'Nginx',
+      'GitHub Actions',
+      'AWS EC2',
+      'HTML/CSS'
+    ],
+    github: 'https://github.com/TarunUk/Docker-Multi-Tier-Application',
+    image: "/assets/projects/docker-multi-tier.png"
   },
 ];
 
