@@ -41,6 +41,18 @@ const tagColors: Record<string, string> = {
   "Nginx": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
   "Express.js": "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300",
   "MySQL": "bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300",
+  Serverless: "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300",
+  "API Gateway": "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300",
+  "Amazon S3": "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
+  "AWS Lambda": "bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300",
+  HTML: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
+  Automation: "bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300",
+  "ASP.NET MVC": "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300",
+  "C#": "bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/30 dark:text-fuchsia-300",
+  "SQL Server": "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-300",
+  CSS: "bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300",
+  Bootstrap: "bg-pink-100 text-pink-700 dark:bg-pink-900/30 dark:text-pink-300",
+
 };
 
 const getTagColor = (tag: string) =>
