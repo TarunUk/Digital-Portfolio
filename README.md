@@ -1,101 +1,110 @@
-🌐 Digital Portfolio
+# Tarun Rajput | Digital Portfolio
 
-A modern and responsive Digital Portfolio Website built to showcase my projects, skills, and experience in Cloud Computing, Data Science, and Development.
+A modern, responsive developer portfolio showcasing my technical skills, projects, certifications, and experience, with a focus on **Cloud Computing, DevOps, and Software Development**.
 
-🚀 Overview
+## 🚀 About Me
 
-This portfolio represents my journey as a Computer Science student with a focus on building scalable applications, cloud-based solutions, and data-driven projects.
+I am a Computer Science and Engineering student passionate about cloud technologies, DevOps practices, and building scalable applications.
 
-It highlights my:
+I enjoy exploring modern technologies, automating workflows, working with cloud infrastructure, and developing practical solutions to real-world problems.
 
-📂 Projects
+This portfolio highlights my technical journey, projects, and continuous learning.
 
-🛠 Skills
+## ✨ Features
 
-📜 Experience
+- Modern and responsive user interface
+- Interactive project showcase
+- Technical skills and technology stack
+- Resume download functionality
+- Certifications and achievements
+- Contact form integration
+- Social media and professional profile links
+- Smooth navigation and user experience
 
-📞 Contact details
+## 🛠️ Tech Stack
 
-✨ Features
+**Frontend**
+- React.js
+- TypeScript
+- Tailwind CSS
 
-Responsive and modern UI design
+**Tools & Platforms**
+- Git & GitHub
+- Netlify
+- Visual Studio Code
 
-Interactive project showcase
+**Areas of Interest**
+- Cloud Computing
+- DevOps & CI/CD
+- AWS
+- Docker & Kubernetes
+- Cloud Infrastructure & Automation
 
-Resume download option
+## 📂 Project Structure
 
-Contact form integration
-
-Smooth navigation between sections
-
-Social media integration
-
-🛠 Tech Stack
-
-Frontend:
-
-React.js
-
-TypeScript
-
-Tailwind CSS
-
-Tools & Platforms:
-
-Git & GitHub
-
-Netlify (Deployment)
-
-📂 Project Structure
+```text
 Digital-Portfolio/
-│── public/
-│── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│── package.json
-│── README.md
-⚙️ Installation & Setup
+├── public/
+│   └── assets/
+├── src/
+│   ├── app/
+│   │   └── components/
+│   └── ...
+├── package.json
+└── README.md
+```
 
-Clone the repository:
+## ⚙️ Getting Started
 
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
 git clone https://github.com/TarunUk/Digital-Portfolio.git
+```
 
-Navigate to project folder:
+**2. Navigate to the project directory**
 
+```bash
 cd Digital-Portfolio
+```
 
-Install dependencies:
+**3. Install dependencies**
 
+```bash
 npm install
+```
 
-Run the project:
+**4. Start the development server**
 
+```bash
 npm run dev
-📸 Screenshots
+```
 
-(Add your portfolio screenshots here)
+Open the local URL displayed in your terminal to view the portfolio.
 
-🔗 Live Demo
+## 🌐 Live Demo
 
-(Add your deployed link here — Netlify/Vercel)
+**Portfolio:** [Add Your Deployed Portfolio URL Here]
 
-📄 Resume
+## 📄 Resume
 
-You can download my resume directly from the portfolio.
+My resume is available to download directly from the portfolio website.
 
-📬 Contact
+## 📬 Connect With Me
 
-📧 Email: tarunrajput.8606@gmail.com
+- **Email:** tarunrajput.8606@gmail.com
+- **LinkedIn:** [linkedin.com/in/tarunrajput123](https://www.linkedin.com/in/tarunrajput123/)
+- **GitHub:** [github.com/TarunUk](https://github.com/TarunUk)
 
-💼 LinkedIn: https://www.linkedin.com/in/tarunrajput123/
+## 👨‍💻 Author
 
-💻 GitHub: https://github.com/TarunUk
+**Tarun Rajput**
 
-🙌 Acknowledgment
+Computer Science and Engineering Student  
+Aspiring Cloud & DevOps Engineer
 
-This portfolio is built to showcase my skills and projects for learning and professional growth.
+---
 
-👤 Author
-
-Tarun Rajput
+*Built with React, TypeScript, and Tailwind CSS.*
