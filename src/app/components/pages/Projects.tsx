@@ -31,6 +31,10 @@ const tagColors: Record<string, string> = {
   Figma: "bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/30 dark:text-fuchsia-300",
   Netlify: "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300",
   "Google Gemini": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
+  Jenkins: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
+  "Node.js": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
+  "Docker Hub": "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300",
+  "CI/CD": "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300",
 };
 
 const getTagColor = (tag: string) =>
@@ -97,6 +101,23 @@ const projects: Project[] = [
     tags: ['ASP.NET MVC', 'C#', 'SQL Server', 'HTML', 'CSS', 'Bootstrap'],
     github: 'https://github.com/TarunUk/Voter-List',
     image: "/assets/projects/todo_app.png"
+  },
+
+  {
+    title: 'Jenkins CI/CD Pipeline Automation',
+    description: 'Automated CI/CD pipeline using Jenkins, GitHub, and Docker to build, containerize, and deploy a Node.js application.',
+    detailedDescription: 'A DevOps project demonstrating end-to-end CI/CD automation for a Node.js application. Jenkins automates the pipeline by retrieving source code from GitHub, building a Docker image, pushing the image to Docker Hub, and deploying the updated container. The project also uses Jenkins Credentials Manager to securely manage GitHub and Docker Hub credentials.',
+    features: [
+      'Automated source code retrieval from GitHub',
+      'Docker image creation through Jenkins pipeline',
+      'Automated image publishing to Docker Hub',
+      'Deployment of updated Docker containers',
+      'Jenkins pipeline configuration using Jenkinsfile',
+      'Secure credential management using Jenkins Credentials Manager'
+    ],
+    tags: ['Jenkins', 'Docker', 'Docker Hub', 'Node.js', 'GitHub', 'CI/CD', 'HTML/CSS'],
+    github: 'https://github.com/TarunUk/Jenkins-Project',
+    image: "/assets/projects/jenkins-pipeline.png"
   },
 ];
 
