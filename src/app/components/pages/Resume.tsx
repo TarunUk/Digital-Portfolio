@@ -23,6 +23,7 @@ const tagColors: Record<string, string> = {
     HTML: "bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300",
     GitHub: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
     Docker: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
+    Jenkins: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
     Git: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300",
 };
 
@@ -92,7 +93,7 @@ export function Resume() {
                                         LPU, Punjab • 2023 - 2027
                                     </p>
                                     <p className="text-gray-700 dark:text-gray-300 text-sm">
-                                        Specializing in Cloud Computing. Strong foundation in cloud infrastructure, deployment, and building scalable cloud solutions.
+                                        Pursuing a specialization in Cloud Computing and DevOps, with a strong foundation in cloud infrastructure, containerization, CI/CD automation, deployment, and scalable application management. Exploring technologies such as AWS, Docker, Kubernetes, and Jenkins.
                                     </p>
                                 </div>
                             </div>
@@ -149,7 +150,7 @@ export function Resume() {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                             {[
                                 { title: 'Languages', skills: ['Python', 'Cpp', 'SQL', 'Java'] },
-                                { title: 'Cloud Computing', skills: ['AWS', 'Azure', 'Docker', 'Kubernetes', 'Cloud Networking'] },
+                                { title: 'Cloud Computing', skills: ['AWS', 'Azure', 'Docker', 'Kubernetes', 'Jenkins', 'Cloud Networking'] },
                                 { title: 'Frame Work', skills: ['HTML', 'CSS', 'ASP.NET'] },
                                 { title: 'Tools & Platforms', skills: ['Docker', 'Git', 'GitHub', 'Linux'] },
                             ].map((section, i) => (
@@ -170,11 +171,18 @@ export function Resume() {
                     {activeTab === 'certifications' && (
                         <div className="space-y-3">
                             {[
+                                {
+                                    title: 'AWS Certified Cloud Practitioner',
+                                    issuer: 'Amazon Web Services',
+                                    date: '2026',
+                                    logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg'
+                                },
                                 { title: 'Internet of Things', issuer: 'NPTEL', date: 'Oct 2025', logo: 'https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL25CS147S95870078410928835' },
                                 { title: 'Java - The Complete Course 2026', issuer: 'DevTown', date: 'Jan 2026', logo: 'https://media.licdn.com/dms/image/v2/C4E0BAQEBQ0ItUQd9GA/company-logo_200_200/company-logo_200_200/0/1662036891199/devtown_in_logo?e=2147483647&v=beta&t=Hf-n88vMkzoJomBFugU4iUTFhH9ZNGu0Z1pZdv7dWPY' },
                                 { title: 'Fundamentals of Network Communication', issuer: 'Coursera', date: 'Sep 2024', logo: 'https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg' },
                                 { title: 'Packet Switching Networks and Algorithms', issuer: 'Coursera', date: 'Oct 2024', logo: 'https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg' },
                                 { title: 'Complete Python Bootcamp', issuer: 'Udemy', date: 'Feb 2024', logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmNYdgtGqG4D9mGjqKiglVzSkGNjSQKhwArQ&s' },
+
                             ].map((cert, i) => (
                                 <div key={i} className="bg-gradient-to-br from-blue-50 to-white dark:from-blue-900/20 dark:to-gray-800 border-2 border-blue-200 dark:border-blue-800 rounded-lg p-3 hover:border-blue-500 transition-all duration-300">
                                     <div className="flex items-center gap-3">

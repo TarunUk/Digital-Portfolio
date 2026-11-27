@@ -11,6 +11,15 @@ type Certificate = {
 };
 
 const certificates: Certificate[] = [
+        {
+            id: 11,
+            title: "AWS Academy Graduate - Cloud Foundations",
+            issuer: "Amazon Web Services (AWS Academy)",
+            date: "2026",
+            image: "/assets/certificates/aws-cloud-foundations.png",
+            verifyLink: "https://www.credly.com/badges/c97461d2-56d6-4125-b438-eb6f6560642d/public_url",
+
+        },
     {
         id: 1,
         title: "Introduction to Internet of Things",

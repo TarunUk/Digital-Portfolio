@@ -13,6 +13,7 @@ const tagColors: Record<string, string> = {
     Azure: "bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300",
     Docker: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
     Kubernetes: "bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300",
+    Jenkins: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300",
     Git: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300",
     GitHub: "bg-teal-100 text-teal-700 dark:bg-teal-900/30 dark:text-teal-300",
     Figma: "bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/30 dark:text-fuchsia-300",
@@ -35,6 +36,7 @@ const skillLogos: Record<string, string> = {
     AWS: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
     Azure: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
     Docker: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+    Jenkins: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg",
     Kubernetes: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
     Git: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
     GitHub: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
@@ -59,7 +61,7 @@ const skillCategories: SkillCategory[] = [
     {
         title: 'Cloud & DevOps',
         icon: <Cloud className="w-6 h-6" />,
-        skills: ['AWS', 'Azure', 'Docker', 'Kubernetes'],
+        skills: ['AWS', 'Azure', 'Docker', 'Kubernetes', 'Jenkins'],
         iconBg: 'bg-orange-600',
     },
     {
