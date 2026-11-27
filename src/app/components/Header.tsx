@@ -30,7 +30,7 @@ export function Header({ currentPage, onNavigate, darkMode, setDarkMode }: Heade
               />
               <div>
                 <h1 className="text-sm font-semibold text-gray-900 dark:text-white">Tarun Rajput</h1>
-                <p className="text-gray-500 dark:text-gray-400 text-xs">Cloud Computing</p>
+                <p className="text-gray-500 dark:text-gray-400 text-xs">Cloud & DevOps</p>
               </div>
             </div>
             <nav className="flex gap-4">

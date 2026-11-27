@@ -33,7 +33,7 @@ export function Resume() {
     const [activeTab, setActiveTab] = useState<Tab>('education');
 
     const handleDownloadResume = () => {
-        window.open('/assets/TarunCV.pdf', '_blank');
+        window.open('/assets/taruncvsep.pdf', '_blank');
     };
 
     const tabs = [

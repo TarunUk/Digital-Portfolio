@@ -56,16 +56,15 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
               </h1>
 
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                <span className="text-[#187cc4] dark:text-blue-400 font-semibold">An aspiring Cloud Engineer.</span>
+                <span className="text-[#187cc4] dark:text-blue-400 font-semibold">Aspiring Cloud & DevOps Engineer.</span>
               </p>
 
               <p className="text-base text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
-                I work with cloud technologies to build scalable, secure, and reliable systems.
-                My focus is on cloud infrastructure, deployment, and modern cloud platforms.
+                I’m passionate about building scalable cloud solutions and streamlining software delivery through DevOps practices. My interests include cloud infrastructure, AWS, containerization, CI/CD pipelines, and deployment automation.
               </p>
 
               <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
-                I enjoy learning new tools and building solutions that solve real-world problems.
+                I enjoy working with modern technologies, automating workflows, and building reliable systems while continuously exploring new tools and improving my technical skills.
               </p>
 
               <div className="flex gap-4 mx-auto lg:mx-0 justify-center lg:justify-start flex-wrap">
